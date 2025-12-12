@@ -1,0 +1,16 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /* prevent body scrollbar */
+}
+
+#sidebar {
+    height: 100vh; /* full height sidebar */
+    overflow-y: auto; /* allow scroll inside sidebar only */
+}
+
+main {
+    height: 100vh; /* full height main content */
+    overflow-y: auto; /* scroll inside main content if needed */
+}
